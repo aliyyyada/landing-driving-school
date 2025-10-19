@@ -1,0 +1,882 @@
+/*
+div.row {
+    border: 2px solid #000000;
+    padding: 5px;
+    margin: 5px;
+}
+
+[class^="col-"] {
+    border: 1px solid red;
+}
+*/
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter-Regular.woff2') format('woff2');
+    font-weight: 400; 
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter-Black.woff2') format('woff2');
+    font-weight: 800; 
+    font-style: normal;
+}
+
+.row{
+    margin-bottom: 70px !important;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    background-color: #eaeaea !important;
+    z-index: -3;
+    
+}
+
+.background-container {
+    
+
+}
+h1, h2, h3, h4, h5, h6, .font-bold {
+    font-weight: 800; 
+    font-family: 'Inter', sans-serif;
+}
+
+
+p, span, li, a, .font-regular {
+    font-weight: 400; 
+}
+
+
+a {
+    white-space: nowrap; 
+}
+
+.text-muted {
+    white-space: nowrap; 
+}
+
+
+.navbar-nav .nav-link {
+    position: relative; 
+    text-decoration: none; 
+    color: #000; 
+}
+
+.navbar-nav .nav-link::after {
+    content: ''; 
+    position: absolute;
+    bottom: 0; 
+    left: 0;
+    width: 0; 
+    height: 2px; 
+    background-color: #000; 
+    transition: width 0.3s ease; 
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    width: 100%; 
+}
+
+.red-circle {
+    position: absolute;
+    background-color: #ad1807; 
+    border-radius: 100%;
+    z-index: -1; 
+    opacity: 1;
+    
+}
+
+.circle-1 {
+    width: 1000px;
+    height: 1000px;
+    top: -440px;
+    right: -300px;
+}
+.circle-2{
+    width: 800px;
+    height: 800px;
+    top: 1000px;
+    left: -300px;
+}
+
+.circle-3{
+    width: 800px;
+    height: 800px;
+    top: 1800px;
+    right: -400px;
+}
+/*hero section*/
+.hero {
+    position: relative; 
+    z-index: 1; 
+}
+
+.hero-section {
+    display: flex; 
+    align-items: center; 
+    padding: 20px;
+    padding-bottom: 240px;
+    padding-top: 50px;
+}
+
+.main-title {
+    font-size: 66px; 
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: black;
+    max-width: 60%; 
+}
+
+.sub-title {
+    font-size: 18px; 
+    color: #000000;
+    margin-bottom: 20px;
+    max-width: 37%;
+}
+
+.btn-danger {
+    
+    width: 300px;
+    height:55px;
+
+    border: none;
+    border-radius: 5px;
+    padding-bottom: 50px !important;
+    background-color: #ad1807 !important;
+    color: white;
+    
+    cursor: pointer;
+    margin-left: 60px;
+    margin-top: 20px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5) !important;
+
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 800 !important; 
+    font-size: 32px !important; 
+
+    text-shadow: 
+        -0.3px -0.3px 0 #000, 
+         0.3px -0.3px 0 #000, 
+        -0.3px  0.3px 0 #000, 
+         0.3px  0.3px 0 #000; 
+}
+.car-image {
+    position: absolute;
+    top: 30px;
+    left: 470px;
+    max-width: 1000px;
+    z-index: 2; 
+}
+
+.image-container {
+    text-align: right;
+}
+
+/*education info section*/
+
+.education-box{
+    position: relative; 
+    overflow: hidden;
+    background-color: #ffffff95;
+    border-radius: 15%;
+    z-index: 1;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.5);
+    padding: 45px 20px 10px 20px;
+    height: 450px;
+    
+}
+.education-content{
+    color: #000;
+    z-index: 2;
+    opacity: 100%;
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    height: 100%; 
+    position: relative;
+}
+.background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    z-index: -1; 
+   
+}
+.price{
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 800 !important; 
+    font-size: 32px !important; 
+}
+
+
+.btn-sign-up-price{
+    width: 200px;
+    height:40px;
+
+    border: none;
+    border-radius: 5px;
+    padding-bottom: 40px !important;
+    background-color: #ad1807 !important;
+    color: white !important;
+    
+    cursor: pointer;
+    margin-left: 30px;
+    margin-top: 20px;
+    margin-bottom: 30px !important;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5) !important;
+
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 800 !important; 
+    font-size: 28px !important; 
+
+    text-shadow: 
+        -0.3px -0.3px 0 #000, 
+         0.3px -0.3px 0 #000, 
+        -0.3px  0.3px 0 #000, 
+         0.3px  0.3px 0 #000; 
+         
+    align-self: flex-start; 
+    margin-top: auto;
+}
+.catB{
+    font-size: 36px;
+}
+.education-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.education-content ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 16px; 
+}
+
+.education-content ul li i {
+    color: #ad1807;
+    margin-right: 10px;
+    font-size: 18px; 
+}
+/*teachers*/
+.img-fluid {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;   
+    border: 3px solid #ddd;
+    margin: 10px auto;
+    border-radius: 15%;
+}
+.line{
+    margin-bottom: 0px !important;
+    padding-left: 5%;
+
+    
+}
+.gallery{
+    background-color: #ffffff95;
+    border-radius: 20pt;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    flex-grow: 1;
+    margin-bottom: 50px;
+    margin-top: 30px;
+       
+}
+.info-block{
+    background-color: #ffffff95;
+    border-radius: 20pt;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.5);
+    padding: 5% 2% 5% 5%;
+
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-around; 
+    align-items: flex-start; 
+    flex-grow: 1;
+    margin-bottom: 50px;
+    margin-top: 30px;
+           
+}
+.info-block ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.info-block ul li{
+    margin-bottom: 20px !important;
+}
+.info-block ul li i{
+    color: #ad1807;
+    margin-right: 10px;
+    font-size: 28px !important; 
+}
+
+.teachers .col-md-4,
+.teachers .col-md-8 {
+    display: flex !important;
+    flex-direction: column !important; 
+}
+
+.gallery, .info-block {
+    flex-grow: 1 !important; 
+}
+/*reviews*/
+.review{
+    background-color: #ffffff95;
+    border-radius: 20pt;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.5);
+    padding: 5% 2% 2% 5%;
+    display: flex;
+    flex-direction: column !important;
+    flex-grow: 1 !important;
+    margin-right: 10px;
+    height: 100%;
+}
+.text-review{
+    padding-left: 5%;
+    margin: 5pt 0pt 5pt 0pt !important;
+
+}
+.reviews-box{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch !important;
+    margin-top: 35pt !important;
+
+}
+
+.review-img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.top-review{
+    display: flex !important;
+    flex-direction: row !important;
+    margin-bottom: 2pt !important;
+}
+.review-img-box{
+    max-width: 20% !important;
+}
+.review-name-box{
+    max-width: 80% !important;
+}
+
+/*form*/
+.form-box{
+    background-color: #ffffff95;
+    border-radius: 20pt;
+    box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.5);
+    padding: 40pt 5pt 2pt 5pt;
+    display: flex;
+    flex-direction: column;
+   
+}
+.form-control{
+    max-width: 70%;
+}
+
+.btn-whatsapp{
+    background-color: #00FF00 !important;
+    color: white !important;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 800 !important; 
+    font-size: 20px !important;
+}
+.btn-telegram{
+    background-color: #129CE6  !important;
+    color: #ffffff !important;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 800 !important; 
+    font-size: 20px !important;
+}
+.btn-sign-up-form{
+    width: 300px !important;
+    height: 20px;
+    align-items: center !important;
+    border: none;
+    border-radius: 5px;
+    
+    background-color: #ad1807 !important;
+    color: white !important;
+    padding-bottom: 40px !important;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5) !important;
+
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 800 !important; 
+    font-size: 28px !important; 
+
+    text-shadow: 
+        -0.3px -0.3px 0 #000, 
+         0.3px -0.3px 0 #000, 
+        -0.3px  0.3px 0 #000, 
+         0.3px  0.3px 0 #000; 
+         
+    align-self: flex-start; 
+    margin-top: auto;
+}
+.form-btn-box{
+    margin-top: 0pt;
+    display: flex !important;
+    justify-content: center !important;
+    
+}
+.form-line{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+   
+}
+/*footer*/
+
+.footer {
+    background-color: #ad1807; 
+    color: #FFFFFF; 
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.footer-logo {
+    width: 150px; 
+    height: auto;
+}
+
+
+@media (max-width: 1280px) {
+    /*hero section*/
+    .car-image {
+        position: absolute; 
+        max-width: 780px;
+        top: 30px;
+        left: 440px;
+        z-index: 2;
+    }
+    .main-title{
+        font-size: 54px; 
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: black;
+        max-width: 70%;
+    }
+
+    .sub-title {
+        font-size: 18px; 
+        color: #000000;
+        margin-bottom: 20px;
+        max-width: 40%;
+    }
+    .hero-section {
+        display: flex; 
+        align-items: center; 
+        padding: 20px;
+        padding-bottom: 200px;
+        padding-top: 50px;
+    }
+    /*education info section*/
+    .catB{
+        font-size:30px;
+    }
+    
+}
+
+@media (max-width: 992px) {
+    /*hero section*/
+    .car-image {
+        position: absolute; 
+        max-width: 600px;
+        top: 70px;
+        left: 340px;
+        z-index: 2;
+    }
+    .main-title{
+        font-size: 52px; 
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: black;
+        max-width: 80%;
+    }
+
+    .sub-title {
+        font-size: 14px; 
+        color: #000000;
+        margin-bottom: 20px;
+        max-width: 40%;
+    }
+    .hero-section {
+        display: flex; 
+        align-items: center; 
+        padding: 20px;
+        padding-bottom: 160px;
+        padding-top: 50px;
+    }
+    .btn-danger {
+    
+        width: 230px;
+        height:40px;
+    
+        border: none;
+        border-radius: 5px;
+        text-align: center; 
+        padding: 0px !important;
+        line-height: 40px !important;
+        background-color: #ad1807;
+        color: white;
+      
+        cursor: pointer;
+        margin-left: 30px;
+        margin-top: 20px;
+        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5) !important;
+    
+        font-family: 'Inter', sans-serif !important;
+        font-weight: 800 !important; 
+        font-size: 22px !important; 
+    
+        text-shadow: 
+            -0.3px -0.3px 0 #000, 
+             0.3px -0.3px 0 #000, 
+            -0.3px  0.3px 0 #000, 
+             0.3px  0.3px 0 #000; 
+    }
+    /*education info section*/
+    .catB{
+        font-size: 24px;
+    }
+    .education-content{
+        font-size: 14px;
+        line-height: 1.2;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .education-box{
+        padding: 20px 20px 0px 20px;
+        height: 380px;
+    }
+    .price{
+        font-size: 24px !important;
+        align-self: flex-start;
+    }
+    .btn-sign-up-price{
+        width: auto;
+        height: 30px !important;
+        font-size: 20px !important;    
+        align-self: flex-start; 
+        margin-top: 0;  
+        padding: 0;
+        margin-left: 10px;  
+    }
+
+    /*reviews*/
+    .text-review{
+        font-size: 16px !important;
+    }
+    .review-name-box{
+        font-size: 18px !important;
+    }
+    
+    .review-img{
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+    }
+    .review-img-box{
+        max-width: 40%;
+    }
+    .review-name-box{
+        max-width: 60%;
+    }
+    /*form*/
+    .btn-sign-up-form{
+        font-size: 24px !important;
+    }
+    .btn-telegram{
+        font-size: 16px !important;
+    }
+    .btn-whatsapp{
+        font-size: 16px !important;
+    }
+    
+}
+
+@media (max-width: 768px) {
+    /*hero section*/
+    .car-image {
+        position: absolute; 
+        max-width: 500px;
+        top: 70px;
+        left: 230px;
+        z-index: 2;
+    }
+    .main-title{
+        font-size: 38px; 
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: black;
+        max-width: 80%;
+    }
+
+    .sub-title {
+        font-size: 12px; 
+        color: #000000;
+        margin-bottom: 20px;
+        max-width: 50%;
+    }
+    .hero-section {
+        display: flex; 
+        align-items: center; 
+        padding: 20px;
+        padding-bottom: 100px;
+        padding-top: 50px;
+    }
+    .btn-danger {
+    
+        width: 160px;
+        height:30px;
+    
+        border: none;
+        border-radius: 5px;
+        text-align: center; 
+        padding: 0px !important;
+        line-height: 30px !important;
+        background-color: #ad1807;
+        color: white;
+      
+        cursor: pointer;
+        margin-left: 15px;
+        margin-top: 15px;
+        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5) !important;
+    
+        font-family: 'Inter', sans-serif !important;
+        font-weight: 800 !important; 
+        font-size: 18px !important; 
+    
+        text-shadow: 
+            -0.3px -0.3px 0 #000, 
+             0.3px -0.3px 0 #000, 
+            -0.3px  0.3px 0 #000, 
+             0.3px  0.3px 0 #000; 
+    }
+    .navbar {
+        height: auto; 
+        padding: 10px; 
+    }
+    .navbar-nav {
+        flex-direction: column; 
+        gap: 10px; 
+        padding: 0;
+    }
+    .navbar-nav .nav-link {
+        font-size: 12px; 
+        padding: 5px 10px; 
+    }
+
+    /*education info section*/ 
+    .catB{
+        font-size: 18px;
+    }
+    .education-content{
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .education-content ul li {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        font-size: 12px; 
+    }
+    .education-box{
+        padding: 15px 10px 0px 20px;
+        height: 340px !important;
+        
+    }
+    .price{
+        font-size: 17px !important;
+        align-self:flex-start !important;
+        
+    }
+    .btn-sign-up-price{
+        width: 120px !important;
+        height: 30px !important;
+        font-size: 14px !important;
+        padding: 0 !important; 
+        margin-top:0 !important;
+        line-height: 30px !important;
+        text-align: center;
+        margin-left: 3px;
+    
+    }
+    /*reviews*/
+    .text-review{
+        font-size: 12px !important;
+    }
+        
+    .review-img{
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+    }
+    .review-img-box{
+        max-width: 40%;
+    }
+    .review-name-box{
+        max-width: 60%;
+    }
+    
+    /*form*/
+    .btn-sign-up-form{
+        font-size: 20px !important;
+        width: 150px;
+        height: 22px;
+    }
+    .btn-telegram{
+        font-size: 12px !important;
+    }
+    .btn-whatsapp{
+        font-size: 12px !important;
+    }
+    .form-line{
+        margin-bottom: 20px;
+    }
+    /*footer */
+    .footer p{
+        font-size: 10px !important;
+    }
+    .footer-logo{
+        width: 100px;
+    }
+    
+}
+
+@media (max-width: 576px) {
+    /*hero section*/
+    .car-image {
+        position: absolute; 
+        max-width: 400px;
+        top: 80px;
+        left: 230px;
+        z-index: 2;
+    }
+    .main-title{
+        font-size: 32px; 
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: black;
+        max-width: 80%;
+    }
+
+    .sub-title {
+        font-size: 10px; 
+        color: #000000;
+        margin-bottom: 20px;
+        max-width: 50%;
+    }
+    .hero-section {
+        display: flex; 
+        align-items: center; 
+        padding: 20px;
+        padding-bottom: 100px;
+        padding-top: 50px;
+    }
+    .btn-danger {
+    
+        width: 160px;
+        height:30px;
+    
+        border: none;
+        border-radius: 5px;
+        text-align: center; 
+        padding: 0px !important;
+        line-height: 30px !important;
+        background-color: #ad1807;
+        color: white;
+      
+        cursor: pointer;
+        margin-left: 15px;
+        margin-top: 15px;
+        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5) !important;
+    
+        font-family: 'Inter', sans-serif !important;
+        font-weight: 800 !important; 
+        font-size: 18px !important; 
+    
+        text-shadow: 
+            -0.3px -0.3px 0 #000, 
+             0.3px -0.3px 0 #000, 
+            -0.3px  0.3px 0 #000, 
+             0.3px  0.3px 0 #000; 
+    }
+    /*education info section*/
+    .catB{
+        font-size: 16px;
+        
+    }
+    .education-content{
+        font-size: 10px;
+        
+
+    }
+    .education-content ul li {
+        font-size: 10px; 
+    }
+    .education-box{
+        padding: 15px 20px 0px 20px;
+        width: 170px;
+        height: 300px !important;
+    }
+    /*teachers*/
+    .info-block ul li{
+        font-size: 14px;
+        margin-bottom: 10px !important;
+    }
+
+    /*reviews*/
+    .text-review{
+        font-size: 10px !important;
+    }
+     
+    .review-img{
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+    }
+    .review-img-box{
+        max-width: 50%;
+    }
+    .review-name-box{
+        max-width: 50%;
+    }
+
+    /*form*/
+    input::placeholder{
+        font-size: 12px !important;
+    }
+
+    .btn-sign-up-form{
+        font-size: 18px !important;
+    
+    }
+}
